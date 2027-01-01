@@ -248,7 +248,7 @@ runs:
         pack build "${{ steps.config.outputs.image_name }}" "${build_args[@]}"
 
     - name: Scan Image
-      uses: infrabits/ci-image-scan@4e106d860c9d32fb3c7aaf784bb6db57a0ad583d # v1.11.3
+      uses: infrabits/ci-image-scan@0adc9c69fe5b4f2d942e916e9e61d699255434d2 # v1.12.0
       with:
         image: "${{ steps.config.outputs.image_name }}"
         comment_on_pr: "${{ inputs.comment_safety_checks == 'true' && inputs.github-token != '' }}"
